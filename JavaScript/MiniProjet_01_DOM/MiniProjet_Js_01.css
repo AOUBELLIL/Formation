@@ -1,0 +1,103 @@
+body{
+    background-color: #6a72d9;
+    font-family: 'Eras Demi ITC', sans-serif;
+}
+
+
+.header-title {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+}
+
+.header-title img {
+    width: 5%;
+    height: 5%;
+}
+
+.header-title h1 {
+    color: #fff;
+    font-size: 2.5rem;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.content .card {
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.card:hover{
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+.card-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6F61C1;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card-logo img {
+    width: 80%;
+    height: 80%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.card-name{
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.card-profession {
+    font-size: 1rem;
+    color: #6a72d9;
+    margin: 0;
+}   
+
+.card-description {
+    font-size: 0.9rem;
+    color: #a3a0a0;
+    text-align: center;
+}
+.competences {
+    background-color: #e6e6ec;
+    color: #6a72d9;
+    font-size: 0.85rem;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin : 5px;
+    border-radius: 20px;
+    gap: 10px;
+}

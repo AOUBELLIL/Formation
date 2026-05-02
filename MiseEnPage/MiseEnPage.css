@@ -1,0 +1,77 @@
+body{
+    background-color: #edeef5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.header{
+    background-color: aqua;
+    display: flex;
+    justify-content: space-around;
+}
+
+.logo{
+    font-family: "Arial Rounded MT Bold", system-ui;
+    background-color: chartreuse;
+    display: flex;
+    color: #FE7100;
+    justify-content: center;
+    align-items: center;
+    gap:5px;
+}
+
+.searchbar{
+    background-color: chocolate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-input{
+    background-color: transparent;
+    padding: 10px;
+    border: 2px solid #FE7100;
+    border-radius: 5px 0 0 5px;
+    /* width: 200px; */
+}
+
+.search-button{
+    padding: 10px 20px;
+    border: 2px solid #FE7100;
+    background-color: #FE7100;
+    color: white;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+
+.navbar {
+    background-color: #f39494;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-items{
+    font-family: "Arial Rounded MT Bold", system-ui;
+    text-decoration: none;
+    color: white; 
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.content{
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+}

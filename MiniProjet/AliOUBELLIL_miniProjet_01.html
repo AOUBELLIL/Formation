@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniProjetHtml</title>
+</head>
+
+<body>
+    <header>
+        <h1>Mini projet_01 HTML</h1>
+    </header>
+
+    <nav>
+        <div id="navMenu">
+            <span><a href="https://www.google.com/" target="_blank">Google</a></span>
+            <span><a href="https://www.youtube.com/" target="_blank">YouTube</a></span>
+            <span><a href="#descriptionDuProjet">Description du projet</a></span>
+            <span><a href="#formulaireContact">Formulaire de contact</a></span>
+        </div>
+    </nav>
+
+    <main>
+        
+        <!-- Section pour la description du projet -->
+        <div id="descriptionDuProjet">
+            <h2><u>Description du projet</u></h2>
+            <ol>
+                <li><b><u>Objectif du projet</u></b></li>
+                    <p>
+                        L'objectif du mini-projet est de créer une page web simple en utilisant les éléments HTML de base. La page doit inclure des sections, des titres, des paragraphes, des liens, et d'autres éléments de structure pour démontrer la compréhension des concepts HTML.
+                    </p>
+
+                <li><b><u>Début de la page</u></b></li>
+                <ul>
+                    <li>Créer une page HTML avec un <i><b>head</b></i> et un <i><b>body</b></i> ;</li>
+                    <li>Ajouter un <i><b>Titre</b></i> à la page ;</li>
+                    <li>Ajouter des metadata tel <i><b>L'encodage</b></i> et <i><b>La traille de l'écran</b></i> ;</li>
+                </ul>
+                <br/>
+
+                <li><b><u>Organisation de la page</u></b></li>
+                    <ul>
+                        <li>Ajouter un <i><b>header</b></i> avec le titre de la page ;</li>
+                        <li>Ajouter un <i><b>nav</b></i> avec des liens de navigation ;</li>
+                        <li>Ajouter un <i><b>main</b></i> pour le contenu principal de la page ;</li>
+                        <li>Ajouter un <i><b>footer</b></i> pour le pied de page ;</li>
+                    </ul>
+                <br/>
+
+                <li><b><u>Organisation du contenu</u></b></li>
+                    <ul>
+                        <li>Ecrire des titre avec les balises <i><b>h1</b></i> à <i><b>h6</b></i> ;</li>
+                        <li>Ecrire des <i><b>paragraphes</b></i> pour decrire du contenu;</li>
+                        <li>Mettre en valeur <i><b>(gras</b></i> , <i><b>italique</b></i> ou <i><b>souligné)</b></i> le texte ;</li>
+                        <li>Ajouter <i><b>des commentaires</b></i> pour expliquer le code;</li>
+                    </ul>
+                <br/>
+
+                <li><b><u>Liens, images et multimédia</u></b></li>
+                    <ul>
+                        <li>Ajouter <i><b>deux liens</b></i> pour navigation <i><b>externes</b></i> ;</li>
+                        <li>Ajouter <i><b>deux liens</b></i> pour navigation <i><b>internes</b></i> ;</li>
+                        <li>Ajouter <i><b>deux images</b></i> ;</li>
+                        <li>Chaque image doit contenir 
+                            <ul>
+                                <li>Un <i><b>attribut alt</b></i> pour la description de l'image ;</li>
+                                <li>Un <i><b>attribut title</b></i> pour le titre de l'image ;</li>
+                            </ul>
+                        </li>
+                        <li>Ajouter une <i><b>vidéo</b></i> et un <i><b>fichier audio</b></i> dans la page ;</li>
+                    </ul>
+                <br/>
+
+                <li><b><u>Liste et tableaux</u></b></li>
+                    <ul>
+                        <li>Ajouter une <i><b>liste ordonnée</b></i> avec la balise <i><b>ol</b></i> ;</li>
+                        <li>Ajouter une <i><b>liste non ordonnée</b></i> avec la balise <i><b>ul</b></i> ;</li>
+                        <li>Ajouter un <i><b>tableau</b></i> avec les jours de la semaine et les jours de scolarité ;</li>
+                    </ul>
+                <br/>
+
+                <li><b><u>Un formulaire de contact</u></b></li>
+                    <ul>
+                        <li>Ajouter des <i><b>champs</b></i>: Nom et prénom, email, age</li>
+                        <li>Ajoute des <i><b>checkboxes</b></i> et <i><b>radiobuttons</b></i> ;</li>
+                        <li>Ajouter un <i><b>textarea</b></i> pour les commentaires ;</li>
+                        <li>Ajouter un <i><b>bouton de soumission</b></i> ;</li>    
+                        <li>Ajouter les attributs <i><b>required</b></i> et <i><b>placeholder</b></i> aux éléments du formulaire ;</li>
+                        <li>Limiter les valeurs maximale des nombre <i><b>min</b></i> et <i><b>max</b></i> ;</li>
+                    </ul>
+            </ol>          
+        </div>
+
+        <!-- Section pour le formulaire de contact -->
+        <div id="formulaireContact">
+            <h2><u>Formulaire de contact</u></h2>
+            <form action="#" method="post">
+                <div>
+                    <label for="name">Nom</label>
+                    <input type="text" id="name" name="name" required placeholder="Entrez le nom">
+                    <label for="prenom">Prénom</label>
+                    <input type="text" id="prenom" name="prenom" required placeholder="Entrez le prénom">
+                    <br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="Adresse email"><br><br>
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" required min="1" max="120"><br><br>
+                
+                    <div> 
+                        <b>Genre:</b>
+                                <input type="radio" id="male" name="gender" value="male">
+                                <label for="male">Masculin</label>
+                                <input type="radio" id="female" name="gender" value="female">
+                                <label for="female">Féminin</label> 
+                    </div><br>
+                    <div>
+                        <h4>Centres d'intérêt:</h4>
+                            <ul type="none">
+                                <li><input type="checkbox" id="sports" name="interests" value="sports">
+                                <label for="sports">Sports</label></li>
+                                    <li><input type="checkbox" id="reading" name="interests" value="reading">
+                                    <label for="reading">Lecture</label></li>
+                                    <li><input type="checkbox" id="coding" name="interests" value="coding">
+                                    <label for="coding">Programmation</label></li>
+                                    <li><input type="checkbox" id="music" name="interests" value="music">
+                                    <label for="music">Musique</label></li>
+                                    <li><input type="checkbox" id="travel" name="interests" value="travel">
+                                    <label for="travel">Voyage</label></li>
+                            </ul>
+                    </div><br>
+
+                
+                    <label for="comments">Commentaires:</label>
+                    <textarea id="comments" name="comments" placeholder="Entrez vos commentaires"></textarea>
+                </div>
+                <br>
+                <div>
+                    <button type="submit">Valider</button>
+                    <button type="reset">Annuler</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <h4>Footer</h4>
+    </footer>
+</body>
+</html>
